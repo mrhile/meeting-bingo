@@ -1,0 +1,10 @@
+{
+  "containerName": "meeting-bingo-dev-1",
+  "baseImage": "node:20-alpine",
+  "port": 3000,
+  "hasNativeModules": false,
+  "devCommand": "npm run dev -- --host 0.0.0.0",
+  "envFile": ".env",
+  "additionalVolumes": [],
+  "buildArgs": {}
+}
